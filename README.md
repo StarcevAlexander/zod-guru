@@ -1,15 +1,15 @@
-> **DEPRECATED:** this crate has been renamed to [`zod-guru`](https://crates.io/crates/zod-guru). New code should depend on `zod-guru`.
-
-# zodguru
+# zod-guru
 
 **zod-style schema validation for Rust** — composable schema builders that validate `serde_json::Value` and report EVERY issue with its full path, zero dependencies beyond serde_json.
+
+Formerly published on crates.io as `zodguru`.
 
 For TypeScript/JavaScript developers who miss [zod](https://zod.dev)'s composable validation when handling untyped JSON in Rust (webhooks, config files, third-party API payloads).
 
 ## Usage
 
 ```rust
-use zodguru::{number, object, string, check};
+use zod_guru::{number, object, string, check};
 use serde_json::json;
 
 let user_schema = object()
