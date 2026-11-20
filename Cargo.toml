@@ -1,8 +1,8 @@
 [package]
 name = "zodguru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
-description = "zod-style schema validation for Rust - composable builders that validate serde_json::Value and report every issue with its path, zero dependencies"
+description = "DEPRECATED: renamed to zod-guru - use that crate instead"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/StarcevAlexander/zodguru"
 homepage = "https://github.com/StarcevAlexander/zodguru"

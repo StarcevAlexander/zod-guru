@@ -1,3 +1,5 @@
+> **DEPRECATED:** this crate has been renamed to [`zod-guru`](https://crates.io/crates/zod-guru). New code should depend on `zod-guru`.
+
 # zodguru
 
 **zod-style schema validation for Rust** — composable schema builders that validate `serde_json::Value` and report EVERY issue with its full path, zero dependencies beyond serde_json.
