@@ -1,3 +1,19 @@
+//! Zod-style schema validation over `serde_json::Value`: string, number,
+//! boolean, object and array schemas with length/value bounds, optional
+//! fields and typed issue lists carrying paths.
+//!
+//! ```rust
+//! use serde_json::json;
+//! use zod_guru::{number, object, string, validate};
+//!
+//! let user = object()
+//!     .field("name", string().min_len(2).build())
+//!     .field("age", number().min(0.0).max(150.0).build())
+//!     .build();
+//! let issues = validate(&user, &json!({"name": "Ada", "age": 36}));
+//! assert!(issues.is_empty(), "issues: {issues:?}");
+//! ```
+
 use serde_json::Value;
 
 #[derive(Clone, Debug, PartialEq)]

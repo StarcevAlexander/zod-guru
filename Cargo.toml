@@ -1,6 +1,6 @@
 [package]
 name = "zod-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "zod-style schema validation for Rust - composable builders that validate serde_json::Value and report every issue with its path, zero dependencies"
 license = "MIT OR Apache-2.0"
